@@ -36,7 +36,7 @@ Para testar este pipeline localmente, siga os passos abaixo:
 Execute o seguinte script no seu ambiente MySQL:
 
 ```sql
-CREATE DATABASE IF NOT EXISTS integracao_estagio;
+CREATE DATABASE IF NOT EXISTS etl_funcionarios;
 USE integracao_estagio;
 
 CREATE TABLE IF NOT EXISTS tb_usuarios_tratados (
@@ -63,3 +63,5 @@ pip install pymysql
 python etl.py
 ```
 * Abra o banco e rode um `SELECT * FROM tb_usuarios_tratados;` para checar os registros que foram inseridos e tratados pelo pipeline.
+
+* !IMPORTANTE! Os nomes e dados apresentados no código e no banco de dados são fictícios e foram gerados apenas para fins de estudo.
