@@ -8,7 +8,7 @@ try:
         host="localhost",
         user="root",
         password="digite_sua_senha_aqui", 
-        database="integracao_estagio"
+        database="etl_funcionarios"
     )
     print("✓ Conexão com o MySQL realizada com sucesso!")
 except Exception as e:
